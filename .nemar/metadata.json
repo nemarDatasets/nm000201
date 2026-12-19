@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ERP paradigm of the Mobile BCI dataset",
-  "description": "A mobile brain-computer interface dataset containing scalp- and ear-EEG recordings from 24 healthy participants performing a visual oddball (P300/ERP) paradigm while standing, walking, and running. EEG was recorded from 73 channels with additional EOG across five sessions per subject. This derivative version is formatted in BIDS with HED event annotations for benchmarking BCI decoding during locomotion.",
-  "methods_description": "EEG was recorded with a BrainAmp amplifier (Brain Products) using 73 Ag/AgCl electrodes referenced to FCz and grounded at Fpz, plus 4 EOG channels. Participants performed a visual oddball task with Target and NonTarget stimuli during standing, walking, and running. Data were sampled at 100 Hz, with impedance kept below 50 kOhm.",
+  "description": "This dataset contains the event-related potential (P300 oddball) portion of the Mobile BCI dataset. Scalp EEG was recorded from 24 healthy participants over 5 sessions each while they performed a visual target/non-target oddball task during standing, walking, and running. It is a MOABB-derived BIDS version of the original recordings, intended for studying brain-computer interfaces in mobile settings.",
+  "methods_description": "EEG was recorded with a BrainAmp amplifier using 73 Ag/AgCl channels (standard_1005 montage, FCz reference, Fpz ground) plus 4 EOG channels. The data are provided at 100 Hz in BrainVision format. Participants performed a visual oddball task with Target and NonTarget events and 1.0 s trials while standing, walking, and running.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,31 +22,27 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "P300"
     },
     {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
-    },
-    {
-      "term": "ear-EEG"
+      "term": "event-related potentials"
     },
     {
       "term": "mobile BCI"
     },
     {
+      "term": "ear-EEG"
+    },
+    {
       "term": "locomotion"
     },
     {
-      "term": "SSVEP"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -96,7 +92,7 @@
     "eeg"
   ],
   "sizes": [
-    "8.08 GB (297 files)"
+    "8.95 GB (350 files)"
   ],
   "formats": [
     ".bdf",
@@ -109,5 +105,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "94ff0b59a6e732a6d16b632d13e6bb79e190c321a989c95e4bb7ff5c07b2e242"
+  "source_hash": "84a888da6d7dac097efe2855ed6a3e42f7f3b08d6b0754963221be07cf35a74e"
 }
