@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "ERP paradigm of the Mobile BCI dataset",
-  "description": "This dataset contains the event-related potential (P300 oddball) portion of the Mobile BCI dataset. Scalp EEG was recorded from 24 healthy participants over 5 sessions each while they performed a visual target/non-target oddball task during standing, walking, and running. It is a MOABB-derived BIDS version of the original recordings, intended for studying brain-computer interfaces in mobile settings.",
-  "methods_description": "EEG was recorded with a BrainAmp amplifier using 73 Ag/AgCl channels (standard_1005 montage, FCz reference, Fpz ground) plus 4 EOG channels. The data are provided at 100 Hz in BrainVision format. Participants performed a visual oddball task with Target and NonTarget events and 1.0 s trials while standing, walking, and running.",
+  "description": "This dataset contains the event-related potential (ERP) paradigm recordings from the Mobile BCI dataset. Scalp EEG and ear-EEG were recorded from 24 healthy participants performing a visual oddball (P300) task with target and non-target stimuli. The recordings were made while participants stood, walked, and ran, and the data are provided in BIDS format with HED event annotations.",
+  "methods_description": "Recordings used a BrainAmp amplifier with Ag/AgCl electrodes (FCz reference, Fpz ground), a 73-channel montage including EOG, and a 60 Hz line frequency. Participants performed a visual oddball task in a mobile setting across 5 sessions each. Impedance was kept below 50 kOhm.",
   "license": "CC BY 4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "EEG"
     },
     {
-      "term": "P300"
+      "term": "ERP"
     },
     {
-      "term": "event-related potentials"
+      "term": "P300"
     },
     {
       "term": "mobile BCI"
@@ -92,10 +92,9 @@
     "eeg"
   ],
   "sizes": [
-    "8.95 GB (350 files)"
+    "15.78 GB (576 files)"
   ],
   "formats": [
-    ".bdf",
     ".eeg",
     ".json",
     ".md",
@@ -105,5 +104,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "84a888da6d7dac097efe2855ed6a3e42f7f3b08d6b0754963221be07cf35a74e"
+  "source_hash": "1788d8cc6acc3ed9cb35b84e7ee2d2af8e263988f979b5d7c2bb4eca018a66b2"
 }
