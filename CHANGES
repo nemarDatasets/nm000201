@@ -1,3 +1,8 @@
+1.1.0 2026-12-20
+  - Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (.vhdr/.vmrk/.eeg) format using MOABB develop (commit 11005f45): Rebuilt all 113 500 Hz ERP sessions (46 EEG + 4 EOG channels) across 24 subjects from sourcedata BrainVision recordings.
+  - Archived prior v1.0.4 `*_scans.tsv` tables unchanged under `sourcedata/scans-1.0.4/`.
+  - Preserved `sourcedata/`, `Name`, `DatasetDOI`, `License`, `Authors`, `ReferencesAndLinks`, and existing `participants.tsv` entries.
+
 1.0.4 2026-10-19
   - sourcedata: added 65 files (761,731,537 bytes) from OSF r7s9b /sourcedata/ (50 ch, 500 Hz): 21 absent sessions (sub-01 ses-01, sub-01 ses-04, sub-01 ses-05, sub-04 ses-02, sub-04 ses-03, sub-04 ses-05, sub-09 ses-02, sub-11 ses-01, sub-11 ses-02, sub-11 ses-03, sub-11 ses-05, sub-12 ses-03, sub-18 ses-04, sub-19 ses-04, sub-21 ses-03, sub-22 ses-01, sub-22 ses-02, sub-22 ses-04, sub-24 ses-01, sub-24 ses-02, sub-24 ses-04); sub-11 ses-04 (.eeg), sub-19 ses-01 (.vmrk).
   - sourcedata: REPLACED sub-07 ses-01, ses-02, ses-03, ses-04, ses-05 (15 files): the deposited files were the 73 ch / 100 Hz copy; now the 50 ch / 500 Hz originals of the same name.

@@ -22,6 +22,7 @@
 	},
 	"Description": "Event annotations for p300 task (NonTarget, Target).",
 	"StimulusPresentation": {
+		"SoftwareName": "MATLAB 2018a, Psychophysics Toolbox, BrainVision, Smarting Android application",
 		"StimulusType": "visual oddball",
 		"StimulusModalities": [
 			"visual"
